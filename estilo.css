@@ -1,0 +1,54 @@
+body{
+    font: normal 15pt Arial;
+    background: url(login/imagem/grafico-05.jpg);
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    backdrop-filter: blur(4px);
+    height: 94.5vh;
+    
+}
+
+h1{
+    color: #ffffff;
+}
+
+section p{
+    color: aqua;
+}
+div#pais{
+    display: inline-block;
+    background: #54a9e28e;
+    color: black;
+    width: 200px;
+    height: 60px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px 1px black;
+}
+
+div a{
+    text-decoration: none;
+    color: yellow;
+}
+
+div a:hover{
+    text-decoration: underline;
+    color: red;
+}
+
+div#res{
+    display: inline-block;
+    margin-top: 5px;
+    margin: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px 1px black;
+}
+
+footer > p{
+    text-align: right;
+    color: green;
+    font-style: italic;
+}

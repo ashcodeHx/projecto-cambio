@@ -1,0 +1,83 @@
+body{ 
+    background: url(imagem/wallpaper005.jpg); 
+    backdrop-filter: blur(5px);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+h1{
+    font: bold 20pt Arial;
+    text-align: center;
+    margin-top: 20px;
+    color: #000000; 
+}
+
+section{
+    text-align: center;
+}
+
+div.quadrado{
+    display: inline-block;
+    width: 30%;
+    height: 100px;
+    line-height: 75px;
+    background-color: #918c8c7c;
+    border: 1px solid #0000004f;
+    border-radius: 49%;
+    text-align: center;
+    margin-top: 10px; 
+    margin-left: auto;   
+ }
+
+ div#cor1{
+    background: url(imagem/africa-sul.jpg);
+    background-size: cover;
+ }
+
+ div#cor2{
+    background: url(imagem/angola.jpg);
+    background-size: cover;
+ }
+
+ div#cor3{
+    background: url(imagem/america.jpg);
+    background-size: cover;
+ }
+
+ div#cor4{
+    background: url(imagem/brasil.jpg);
+    background-size: cover;
+ }
+
+ div#cor5{
+    background: url(imagem/portugal.jpg);
+    background-size: cover;
+ }
+
+ div#res{
+   display: inline-block;
+   margin-top: 40px;
+   padding: 10px;
+   width: 80%;
+ }
+
+ div#cor6{
+    background: url(imagem/reino-unido.jpg);
+    background-size: cover;
+ }
+
+ p a{
+    text-decoration: none;
+    color: blue;
+ }
+
+ p a:hover{
+    text-decoration: underline;
+    color: red;
+ }
+
+footer p{
+    color: blue;
+    text-align: right;
+    font-style: italic;
+}

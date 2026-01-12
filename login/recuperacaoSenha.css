@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=poppins:ital,wgt@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(imagem/erro-01.jpg);
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(10px);
+}
+
+.container{
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(255, 255, 255, .2);
+    backdrop-filter: blur(500px);
+}
+
+.container h1{
+    font-size: 30px;
+    text-align: center;
+    color: blue;
+}
+
+.container h2{
+    text-align: center;
+    color: green;
+}
+
+.input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    outline: none;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-box input::placeholder{
+    color: #dfdbdb;
+}
+
+.input-box i{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.login{
+    width: 15%;
+    height: 50px;
+    background-color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);  
+    margin-bottom: 20px;
+    margin-left: 84%;
+}
+
+.login:hover{
+    background-color: #b5eb64a9;
+    border: 2px solid rgba(255, 255, 255, .2);
+    color: #fff;
+    transition: 0.5s;
+}
+
+.register-link{
+    font-size:14px;
+    text-align: center;
+    margin: 20px;
+}
+
+.register-link a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+
+.register-link a:hover{
+    text-decoration: underline;
+    color: yellow;
+}
+
+p a{
+    text-decoration: none;
+}
+
+p a:hover{
+    text-decoration: underline;
+    color: yellow;
+}
+
+button a{
+    text-decoration: none;
+}
+
+main footer{
+    color: #42f042;
+    font-style: italic;
+    text-align: right;
+}
+
+form p{
+    text-align: center;
+    color: yellow;
+    margin-top: 10px;
+}
