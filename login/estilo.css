@@ -26,7 +26,8 @@ div.quadrado{
     border-radius: 49%;
     text-align: center;
     margin-top: 10px; 
-    margin-left: auto;   
+    margin-left: auto;  
+    cursor: pointer; 
  }
 
  div#cor1{
